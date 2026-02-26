@@ -1,0 +1,5 @@
+BehaviorKind,Prompt,Prompt2,Start,Duration,Pos1X,Pos1Y,Pos1Z,Pos2X,Pos2Y,Pos2Z
+ExitButtonFocus,SceneTitle,,0,0,0,0,0,0,0,0
+ModelAnimation,Player,Armature|StandUp,0,0,0,0,0,0,0,0
+CameraMove,,,30,180,0,100,-300,0,150,0
+ButtonSelect,SceneTitle,Start,210,0,0,0,0,0,0,0

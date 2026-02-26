@@ -1,0 +1,14 @@
+Kind,PosX,PosY,PosZ,RotateX,RotateY,RotateZ,ScaleX,ScaleY,ScaleZ,Path
+Effect,400,562,7900,0,0,0,1,1,1,Fire
+Effect,400,562,3900,0,0,0,1,1,1,Fire
+Effect,400,562,13500,0,0,0,1,1,1,Fire
+Effect,-400,562,13500,0,0,0,1,1,1,Fire
+Effect,-400,562,7900,0,0,0,1,1,1,Fire
+Effect,-400,562,3900,0,0,0,1,1,1,Fire
+Field,0,0,0,0,0,0,1,1,1,Stage
+Field,-400,0,3900,0,0,0,1,1,1,Tower
+Field,-400,0,13500,0,0,0,1,1,1,Tower
+Field,400,0,13500,0,0,0,1,1,1,Tower
+Field,400,0,3900,0,0,0,1,1,1,Tower
+Field,-400,0,7900,0,0,0,1,1,1,Tower
+Field,400,0,7900,0,0,0,1,1,1,Tower

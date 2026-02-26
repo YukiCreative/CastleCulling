@@ -1,0 +1,15 @@
+Name,Kind,PosX,PosY,Scale,Right,Left,Up,Down,EventID,ImgName
+CameraReverseH,Button,240,200,0.7,None,None,ExitConfig,CameraReverseV,CameraReverseH,ButtonCameraReverseH.png
+CameraReverseV,Button,240,270,0.7,None,None,CameraReverseH,CameraRotSpeedText,CameraReverseV,ButtonCameraReverseV.png
+CameraRotSpeedText,UIDirectionalInput,240,340,0.7,None,None,CameraReverseV,AutoLockOn,CameraRotSpeed,ButtonCameraRotateSpeed.png
+AutoLockOn,Button,240,390,0.7,None,None,CameraRotSpeedText,SaveConfig,AutoLockOn,ButtonAutoLockOn.png
+SaveConfig,Button,240,460,0.7,None,None,AutoLockOn,TrashConfig,SaveConfig,ButtonSaveConfig.png
+TrashConfig,Button,240,530,0.7,None,None,SaveConfig,InitConfig,TrashConfig,ButtonTrashConfig.png
+InitConfig,Button,240,600,0.7,None,None,TrashConfig,ExitConfig,InitConfig,ButtonInitConfig.png
+ExitConfig,Button,240,670,0.7,None,None,InitConfig,CameraReverseH,ExitConfig,ButtonExitConfig.png
+CameraReverseHToggle,ToggleImage,850,200,0.7,None,None,None,None,None,Toggle.png
+CameraReverseVToggle,ToggleImage,850,270,0.7,None,None,None,None,None,Toggle.png
+CameraRotSpeedBar,UIBar,850,320,0.7,None,None,None,None,None,Fill_HP.png
+AutoLockOnToggle,ToggleImage,850,400,0.7,None,None,None,None,None,Toggle.png
+CameraRotSpeedRightArrow,Image,1200,320,0.7,Nonr,None,None,None,None,MenuArrowRight.png
+CameraRotSpeedLeftArrow,Image,600,320,0.7,Nonr,None,None,None,None,MenuArrowLeft.png

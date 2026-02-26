@@ -1,0 +1,5 @@
+Kind,PosX,PosY,PosZ,RotateX,RotateY,RotateZ,ScaleX,ScaleY,ScaleZ
+BattleWall,0,400,1600,0,0,0,10,10,0.2
+BattleWall,0,400,4000,0,0,0,10,10,0.2
+GroundZako,439.9132,0,3308.368,0,0,0,1,1,1
+GroundZako,-338.4074,0,3316.089,0,0,0,1,1,1

@@ -1,0 +1,4 @@
+PosX,PosY,PosZ,RotateX,RotateY,RotateZ,ScaleX,ScaleY,ScaleZ,EventName
+0,324,0,0,0,0,5,1,2.5,MoveTutorial
+0,418,1162,0,0,0,5,4.16089,0.5,CameraTutorial
+0,400,1900,0,0,0,12.5,5,0.5,DeleteTutorial

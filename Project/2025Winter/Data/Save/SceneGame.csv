@@ -1,0 +1,12 @@
+Name,Kind,PosX,PosY,Scale,Right,Left,Up,Down,EventID,ImgName
+HPDamage,UIBar,270,45,1,None,None,None,None,-1,Damage_HP.png
+HPFill,UIBar,270,45,1,None,None,None,None,-1,Fill_HP.png
+HPHeal,UIBar,270,45,1,None,None,None,None,-1,Heal_HP.png
+HPBase,Image,270,45,1,None,None,None,None,-1,Base_HP.png
+SPDamage,UIBar,270,90,1,None,None,None,None,-1,Damage_HP.png
+SPFill,UIBar,270,90,1,None,None,None,None,-1,Fill_SP.png
+SPMax,UIBar,270,90,1,None,None,None,None,-1,Heal_HP.png
+SPBase,Image,270,90,1,None,None,None,None,-1,Base_HP.png
+SPMaxGuide,Image,500,90,0.8,None,None,None,None,-1,SpecialAttackGuide.png
+LockOnCursor,Image,0,0,0.3,None,None,None,None,-1,LockOnCursor.png
+PermanentButtonGuide,Image,200,600,0.7,None,None,None,None,-1,PermanentButtonGuide.png

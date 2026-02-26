@@ -1,0 +1,4 @@
+Name,Kind,PosX,PosY,Scale,Right,Left,Up,Down,EventID,ImgName
+GameStart,Button,300,100,1,None,None,ReturnToTitle,Setting,ChangeSceneGame,ButtonStartGame.png
+Setting,Button,300,200,1,None,None,GameStart,ReturnToTitle,ChangeSceneConfig,ButtonConfigGame.png
+ReturnToTitle,Button,300,300,1,None,None,Setting,GameStart,ChangeSceneTitle,ButtonReturnToTitle.png

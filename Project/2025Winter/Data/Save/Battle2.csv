@@ -1,0 +1,3 @@
+Kind,PosX,PosY,PosZ,RotateX,RotateY,RotateZ,ScaleX,ScaleY,ScaleZ
+EnemyBoss,0,0,13000,0,180,0,1,1,1
+BattleWall,0,400,10400,0,0,0,10,10,0.2

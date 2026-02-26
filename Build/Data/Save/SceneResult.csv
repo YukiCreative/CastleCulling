@@ -1,0 +1,9 @@
+Name,Kind,PosX,PosY,Scale,Right,Left,Up,Down,EventID,ImgName
+ClearTimeText,Image,400,350,0.7,None,None,None,None,None,ClearTime.png
+Result,Image,200,100,0.8,None,None,None,None,None,Result.png
+ClearTimeSecond2,Image,1000,370,0.5,None,None,None,None,None,Number_0.png
+ClearTimeMinutes1,Image,700,370,0.5,None,None,None,None,None,Number_0.png
+GoTitle,Button,1000,600,0.5,None,None,None,None,GoTitle,GoTitle.png
+ClearTimeSecond1,Image,925,370,0.5,None,None,None,None,None,Number_0.png
+ClearTimeColon,Image,870,370,0.5,None,None,None,None,None,Colon.png
+ClearTimeMinutes2,Image,775,370,0.5,None,None,None,None,None,Number_0.png

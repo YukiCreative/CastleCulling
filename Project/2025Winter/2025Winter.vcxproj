@@ -1,0 +1,731 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="AddressSanitizer|Win32">
+      <Configuration>AddressSanitizer</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="AddressSanitizer|x64">
+      <Configuration>AddressSanitizer</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="MyLibrary\Model\TransparentDraw.cpp" />
+    <ClCompile Include="MyLibrary\PostEffect\PostEffectManager.cpp" />
+    <ClCompile Include="MyLibrary\UI\Canvas.cpp" />
+    <ClCompile Include="MyLibrary\UI\CanvasBehavior.cpp" />
+    <ClCompile Include="Project\CSV\BattleObjectStatus.cpp" />
+    <ClCompile Include="Project\CSV\StageObjectStatus.cpp" />
+    <ClCompile Include="Project\CSV\UIStatus.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossBreak.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossChargeCol.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBoss.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossArmCol.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossArmSwing.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossCharge.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossDeath.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossForward.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossGroundAttackCol.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossJumpAttack.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossLook.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyBoss\EnemyBossStun.cpp" />
+    <ClCompile Include="Project\Enemy\GroundElite\GroundElite.cpp" />
+    <ClCompile Include="Project\Enemy\GroundElite\GroundEliteDamage.cpp" />
+    <ClCompile Include="Project\Enemy\GroundElite\GroundEliteDeath.cpp" />
+    <ClCompile Include="Project\Enemy\GroundElite\GroundEliteIdle.cpp" />
+    <ClCompile Include="MyLibrary\Model\ModelStore.cpp" />
+    <ClCompile Include="Project\Field\StageEffect.cpp" />
+    <ClCompile Include="Project\GameManagement\Event\EventData.cpp" />
+    <ClCompile Include="Project\GameManagement\Event\EventScene.cpp" />
+    <ClCompile Include="Project\GameManagement\Event\MoveTask.cpp" />
+    <ClCompile Include="Project\GameManagement\GameStatus.cpp" />
+    <ClCompile Include="Project\GameManagement\Tutorial.cpp" />
+    <ClCompile Include="Project\Player\EventScenePlayer.cpp" />
+    <ClCompile Include="Project\Player\PlayerAirDodge.cpp" />
+    <ClCompile Include="Project\Player\PlayerAirJump.cpp" />
+    <ClCompile Include="Project\Player\PlayerBebugAttackCol.cpp" />
+    <ClCompile Include="Project\Player\PlayerHardDamage.cpp" />
+    <ClCompile Include="Project\Player\PlayerSpecialAttack.cpp" />
+    <ClCompile Include="Project\Player\PlayerSpecialAttackCol.cpp" />
+    <ClCompile Include="Project\Player\PlayerSpecialPoint.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZako.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoAttack.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoAttackCol.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoBack.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoBreak.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoDamage.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoDeath.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoGetUp.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoIdle.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoMove.cpp" />
+    <ClCompile Include="Project\Enemy\FlyingZako\FlyingZakoStun.cpp" />
+    <ClCompile Include="Project\Player\PlayerDashStop.cpp" />
+    <ClCompile Include="Project\Player\PlayerWalk.cpp" />
+    <ClCompile Include="Project\Player\PlayerWalkStop.cpp" />
+    <ClCompile Include="Project\UI\Controller\BossUI.cpp" />
+    <ClCompile Include="Project\UI\Controller\EnemyUI.cpp" />
+    <ClCompile Include="Project\UI\Controller\PlayerUI.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoGroundDown.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoStun.cpp" />
+    <ClCompile Include="MyLibrary\CSV\CSVLoader.cpp" />
+    <ClCompile Include="Project\CSV\PlayerAttackData.cpp" />
+    <ClCompile Include="Project\CSV\StageTriggerData.cpp" />
+    <ClCompile Include="Project\Enemy\EnemyAttackCol.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoAttack.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoAttackCol.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoBreak.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoMove.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoKnockUp.cpp" />
+    <ClCompile Include="Project\Field\BattleTrigger.cpp" />
+    <ClCompile Include="Project\Field\BattleWall.cpp" />
+    <ClCompile Include="Project\Field\StageTrigger.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoDamage.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoDeath.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZakoIdle.cpp" />
+    <ClCompile Include="MyLibrary\Camera\CameraController.cpp" />
+    <ClCompile Include="MyLibrary\Time\TimeScale.cpp" />
+    <ClCompile Include="MyLibrary\UI\CheckBox.cpp" />
+    <ClCompile Include="MyLibrary\UI\PressableUI.cpp" />
+    <ClCompile Include="MyLibrary\UI\SelectableUI.cpp" />
+    <ClCompile Include="Project\Enemy\Enemy.cpp" />
+    <ClCompile Include="Project\Enemy\GroundZako\GroundZako.cpp" />
+    <ClCompile Include="Project\GameManagement\BattleManager.cpp" />
+    <ClCompile Include="Project\GameManagement\StageLoader.cpp" />
+    <ClCompile Include="Project\Config\ConfigDataHolder.cpp" />
+    <ClCompile Include="Project\Field\Field.cpp" />
+    <ClCompile Include="MyLibrary\Shader\SkyBox.cpp" />
+    <ClCompile Include="MyLibrary\Actor\Actor.cpp" />
+    <ClCompile Include="MyLibrary\Actor\ActorController.cpp" />
+    <ClCompile Include="MyLibrary\Camera\Camera.cpp" />
+    <ClCompile Include="MyLibrary\Core\Application.cpp" />
+    <ClCompile Include="MyLibrary\Core\Input.cpp" />
+    <ClCompile Include="MyLibrary\Core\main.cpp" />
+    <ClCompile Include="MyLibrary\Effect\EffectManager.cpp" />
+    <ClCompile Include="MyLibrary\Effect\EffekseerEffect.cpp" />
+    <ClCompile Include="MyLibrary\Geometry\Geometry.cpp" />
+    <ClCompile Include="MyLibrary\Geometry\Quaternion.cpp" />
+    <ClCompile Include="MyLibrary\Geometry\Vector2.cpp" />
+    <ClCompile Include="MyLibrary\Geometry\Vector3.cpp" />
+    <ClCompile Include="MyLibrary\Model\AnimationModel.cpp" />
+    <ClCompile Include="MyLibrary\Model\Model.cpp" />
+    <ClCompile Include="MyLibrary\Physics\Collidable.cpp" />
+    <ClCompile Include="MyLibrary\Physics\Collider\CapsuleCollider.cpp" />
+    <ClCompile Include="MyLibrary\Physics\Collider\Collider3D.cpp" />
+    <ClCompile Include="MyLibrary\Physics\Collider\CollisionChecker.cpp" />
+    <ClCompile Include="MyLibrary\Physics\Collider\MeshCollider.cpp" />
+    <ClCompile Include="MyLibrary\Physics\Collider\SphereCollider.cpp" />
+    <ClCompile Include="MyLibrary\Physics\NoCollidable.cpp" />
+    <ClCompile Include="MyLibrary\Physics\Physics.cpp" />
+    <ClCompile Include="MyLibrary\Physics\Rigid.cpp" />
+    <ClCompile Include="MyLibrary\Scene\Scene.cpp" />
+    <ClCompile Include="MyLibrary\Scene\SceneController.cpp" />
+    <ClCompile Include="MyLibrary\UI\FadeManager.cpp" />
+    <ClCompile Include="MyLibrary\Shader\ShaderDraw.cpp" />
+    <ClCompile Include="MyLibrary\Shader\ShadowMap.cpp" />
+    <ClCompile Include="MyLibrary\Sound\Music.cpp" />
+    <ClCompile Include="MyLibrary\Sound\Sound.cpp" />
+    <ClCompile Include="MyLibrary\Sound\SoundManager.cpp" />
+    <ClCompile Include="MyLibrary\UI\Button.cpp" />
+    <ClCompile Include="MyLibrary\UI\SelectableController.cpp" />
+    <ClCompile Include="MyLibrary\UI\Image.cpp" />
+    <ClCompile Include="MyLibrary\UI\ImageStore.cpp" />
+    <ClCompile Include="MyLibrary\UI\UIBase.cpp" />
+    <ClCompile Include="MyLibrary\UI\UIController.cpp" />
+    <ClCompile Include="MyLibrary\Utility\MyRandom.cpp" />
+    <ClCompile Include="Project\Player\Player.cpp" />
+    <ClCompile Include="Project\Player\PlayerAttackState.cpp" />
+    <ClCompile Include="Project\Player\PlayerDamage.cpp" />
+    <ClCompile Include="Project\Player\PlayerDeath.cpp" />
+    <ClCompile Include="Project\Player\PlayerDodge.cpp" />
+    <ClCompile Include="Project\Player\PlayerDodgeCol.cpp" />
+    <ClCompile Include="Project\Player\PlayerFall.cpp" />
+    <ClCompile Include="Project\Player\PlayerIdle.cpp" />
+    <ClCompile Include="Project\Player\PlayerJump.cpp" />
+    <ClCompile Include="Project\Player\PlayerJustDodge.cpp" />
+    <ClCompile Include="Project\Player\PlayerLanding.cpp" />
+    <ClCompile Include="Project\Player\PlayerDash.cpp" />
+    <ClCompile Include="Project\Player\PlayerSword.cpp" />
+    <ClCompile Include="Project\Scene\SceneConfig.cpp" />
+    <ClCompile Include="Project\Scene\SceneDebug.cpp" />
+    <ClCompile Include="Project\Scene\SceneGame.cpp" />
+    <ClCompile Include="Project\Scene\SceneGameover.cpp" />
+    <ClCompile Include="Project\Scene\SceneMenu.cpp" />
+    <ClCompile Include="Project\Scene\ScenePause.cpp" />
+    <ClCompile Include="Project\Scene\SceneResult.cpp" />
+    <ClCompile Include="Project\Scene\SceneTitle.cpp" />
+    <ClCompile Include="Project\UI\Controller\ResultUI.cpp" />
+    <ClCompile Include="Project\UI\Controller\TitleUI.cpp" />
+    <ClCompile Include="Project\UI\Dialog.cpp" />
+    <ClCompile Include="Project\UI\UIGenerator.cpp" />
+    <ClCompile Include="Project\UI\UIImage.cpp" />
+    <ClCompile Include="Project\UI\ToggleImage.cpp" />
+    <ClCompile Include="Project\UI\UIBar.cpp" />
+    <ClCompile Include="Project\GameManagement\StageManager.cpp" />
+    <ClCompile Include="Project\UI\UIDirectionalInput.cpp" />
+    <ClCompile Include="MyLibrary\PostEffect\PostEffectVignette.cpp" />
+    <ClCompile Include="Project\UI\UIText.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="MyLibrary\Model\TransparentDraw.h" />
+    <ClInclude Include="MyLibrary\PostEffect\PostEffect.h" />
+    <ClInclude Include="MyLibrary\PostEffect\PostEffectManager.h" />
+    <ClInclude Include="MyLibrary\UI\Canvas.h" />
+    <ClInclude Include="MyLibrary\UI\CanvasBehavior.h" />
+    <ClInclude Include="Project\CSV\BattleObjectStatus.h" />
+    <ClInclude Include="Project\CSV\UIStatus.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossBreak.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossChargeCol.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBoss.h" />
+    <ClInclude Include="MyLibrary\CSV\CSVCreator.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossArmCol.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossArmSwing.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossCharge.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossDeath.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossForward.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossGroundAttackCol.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossJumpAttack.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossLook.h" />
+    <ClInclude Include="Project\Enemy\EnemyBoss\EnemyBossStun.h" />
+    <ClInclude Include="Project\Enemy\GroundElite\GroundElite.h" />
+    <ClInclude Include="Project\Enemy\GroundElite\GroundEliteDamage.h" />
+    <ClInclude Include="Project\Enemy\GroundElite\GroundEliteDeath.h" />
+    <ClInclude Include="Project\Enemy\GroundElite\GroundEliteIdle.h" />
+    <ClInclude Include="MyLibrary\Model\ModelStore.h" />
+    <ClInclude Include="Project\Field\StageEffect.h" />
+    <ClInclude Include="Project\GameManagement\Event\EventTaskBase.h" />
+    <ClInclude Include="Project\GameManagement\Event\EventData.h" />
+    <ClInclude Include="Project\GameManagement\Event\EventScene.h" />
+    <ClInclude Include="Project\GameManagement\Event\MoveTask.h" />
+    <ClInclude Include="Project\GameManagement\GameStatus.h" />
+    <ClInclude Include="Project\GameManagement\Tutorial.h" />
+    <ClInclude Include="Project\Player\EventScenePlayer.h" />
+    <ClInclude Include="Project\Player\PlayerAirDodge.h" />
+    <ClInclude Include="Project\Player\PlayerAirJump.h" />
+    <ClInclude Include="Project\Player\PlayerAttackColHitActor.h" />
+    <ClInclude Include="Project\Player\PlayerBebugAttackCol.h" />
+    <ClInclude Include="Project\Player\PlayerHardDamage.h" />
+    <ClInclude Include="Project\Player\PlayerSpecialAttack.h" />
+    <ClInclude Include="Project\Player\PlayerSpecialAttackCol.h" />
+    <ClInclude Include="Project\Player\PlayerSpecialPoint.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZako.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoAttack.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoAttackCol.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoBack.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoBreak.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoDamage.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoDeath.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoDistanceThreshold.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoGetUp.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoIdle.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoMove.h" />
+    <ClInclude Include="Project\Enemy\FlyingZako\FlyingZakoStun.h" />
+    <ClInclude Include="Project\Player\PlayerDashStop.h" />
+    <ClInclude Include="Project\Player\PlayerWalkStop.h" />
+    <ClInclude Include="Project\Player\PlayerWalk.h" />
+    <ClInclude Include="Project\UI\Controller\BossUI.h" />
+    <ClInclude Include="Project\UI\Controller\EnemyUI.h" />
+    <ClInclude Include="Project\UI\Controller\PlayerUI.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoGroundDown.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoStun.h" />
+    <ClInclude Include="MyLibrary\Camera\CameraController.h" />
+    <ClInclude Include="MyLibrary\CSV\CSVBaseData.h" />
+    <ClInclude Include="MyLibrary\CSV\CSVLoader.h" />
+    <ClInclude Include="MyLibrary\Geometry\Transform.h" />
+    <ClInclude Include="MyLibrary\Time\TimeScale.h" />
+    <ClInclude Include="MyLibrary\UI\CheckBox.h" />
+    <ClInclude Include="MyLibrary\UI\PressableUI.h" />
+    <ClInclude Include="MyLibrary\UI\SelectableUI.h" />
+    <ClInclude Include="Project\CSV\PlayerAttackData.h" />
+    <ClInclude Include="Project\CSV\StageTriggerData.h" />
+    <ClInclude Include="Project\Enemy\Enemy.h" />
+    <ClInclude Include="Project\Enemy\EnemyAttackCol.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoAttack.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoAttackCol.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoBreak.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoDamage.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZako.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoDeath.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoIdle.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoMove.h" />
+    <ClInclude Include="Project\Enemy\GroundZako\GroundZakoKnockUp.h" />
+    <ClInclude Include="Project\Other\HitPoint.h" />
+    <ClInclude Include="Project\Field\BattleTrigger.h" />
+    <ClInclude Include="Project\Field\BattleWall.h" />
+    <ClInclude Include="Project\CSV\StageObjectStatus.h" />
+    <ClInclude Include="Project\Field\StageTrigger.h" />
+    <ClInclude Include="Project\GameManagement\BattleManager.h" />
+    <ClInclude Include="Project\GameManagement\StageLoader.h" />
+    <ClInclude Include="Project\Config\ConfigDataHolder.h" />
+    <ClInclude Include="MyLibrary\Utility\StateMachine.h" />
+    <ClInclude Include="Project\Field\Field.h" />
+    <ClInclude Include="MyLibrary\Shader\SkyBox.h" />
+    <ClInclude Include="MyLibrary\Actor\Actor.h" />
+    <ClInclude Include="MyLibrary\Actor\ActorAttribute.h" />
+    <ClInclude Include="MyLibrary\Actor\ActorController.h" />
+    <ClInclude Include="MyLibrary\Actor\ActorKind.h" />
+    <ClInclude Include="MyLibrary\Actor\AttackCol.h" />
+    <ClInclude Include="MyLibrary\Actor\HitPoint.h" />
+    <ClInclude Include="MyLibrary\Camera\Camera.h" />
+    <ClInclude Include="MyLibrary\Core\Application.h" />
+    <ClInclude Include="MyLibrary\Core\Input.h" />
+    <ClInclude Include="MyLibrary\Effect\EffectManager.h" />
+    <ClInclude Include="MyLibrary\Effect\EffekseerEffect.h" />
+    <ClInclude Include="MyLibrary\Geometry\Geometry.h" />
+    <ClInclude Include="MyLibrary\Geometry\Quaternion.h" />
+    <ClInclude Include="MyLibrary\Geometry\Vector2.h" />
+    <ClInclude Include="MyLibrary\Geometry\Vector3.h" />
+    <ClInclude Include="MyLibrary\Model\AnimationModel.h" />
+    <ClInclude Include="MyLibrary\Model\Model.h" />
+    <ClInclude Include="MyLibrary\Physics\Collidable.h" />
+    <ClInclude Include="MyLibrary\Physics\Collider\CapsuleCollider.h" />
+    <ClInclude Include="MyLibrary\Physics\Collider\Collider3D.h" />
+    <ClInclude Include="MyLibrary\Physics\Collider\CollisionChecker.h" />
+    <ClInclude Include="MyLibrary\Physics\Collider\MeshCollider.h" />
+    <ClInclude Include="MyLibrary\Physics\Collider\SphereCollider.h" />
+    <ClInclude Include="MyLibrary\Physics\NoCollidable.h" />
+    <ClInclude Include="MyLibrary\Physics\Physics.h" />
+    <ClInclude Include="MyLibrary\Physics\Rigid.h" />
+    <ClInclude Include="MyLibrary\Scene\Scene.h" />
+    <ClInclude Include="MyLibrary\Scene\SceneController.h" />
+    <ClInclude Include="MyLibrary\UI\FadeManager.h" />
+    <ClInclude Include="MyLibrary\Shader\MV1Shader\DataType.h" />
+    <ClInclude Include="MyLibrary\Shader\MV1Shader\DxShader_Common_D3D11.h" />
+    <ClInclude Include="MyLibrary\Shader\MV1Shader\DxShader_DataType_D3D11.h" />
+    <ClInclude Include="MyLibrary\Shader\MV1Shader\DxShader_PS_D3D11.h" />
+    <ClInclude Include="MyLibrary\Shader\MV1Shader\DxShader_VS_D3D11.h" />
+    <ClInclude Include="MyLibrary\Shader\MV1Shader\PixelShader.h" />
+    <ClInclude Include="MyLibrary\Shader\MV1Shader\VertexShader.h" />
+    <ClInclude Include="MyLibrary\Shader\ShaderDraw.h" />
+    <ClInclude Include="MyLibrary\Shader\ShadowMap.h" />
+    <ClInclude Include="MyLibrary\Sound\Music.h" />
+    <ClInclude Include="MyLibrary\Sound\Sound.h" />
+    <ClInclude Include="MyLibrary\Sound\SoundManager.h" />
+    <ClInclude Include="MyLibrary\UI\Button.h" />
+    <ClInclude Include="MyLibrary\UI\NoSelectUI.h" />
+    <ClInclude Include="MyLibrary\UI\SelectableController.h" />
+    <ClInclude Include="MyLibrary\UI\Image.h" />
+    <ClInclude Include="MyLibrary\UI\ImageStore.h" />
+    <ClInclude Include="MyLibrary\UI\UIBase.h" />
+    <ClInclude Include="MyLibrary\UI\UIController.h" />
+    <ClInclude Include="MyLibrary\Utility\Color.h" />
+    <ClInclude Include="MyLibrary\Utility\Game.h" />
+    <ClInclude Include="MyLibrary\Utility\MyRandom.h" />
+    <ClInclude Include="MyLibrary\Utility\RangeLimitedValue.h" />
+    <ClInclude Include="MyLibrary\Utility\Utility.h" />
+    <ClInclude Include="Project\Player\Player.h" />
+    <ClInclude Include="Project\Player\PlayerAttackState.h" />
+    <ClInclude Include="Project\Player\PlayerDamage.h" />
+    <ClInclude Include="Project\Player\PlayerDeath.h" />
+    <ClInclude Include="Project\Player\PlayerDodge.h" />
+    <ClInclude Include="Project\Player\PlayerDodgeCol.h" />
+    <ClInclude Include="Project\Player\PlayerFall.h" />
+    <ClInclude Include="Project\Player\PlayerIdle.h" />
+    <ClInclude Include="Project\Player\PlayerJump.h" />
+    <ClInclude Include="Project\Player\PlayerJustDodge.h" />
+    <ClInclude Include="Project\Player\PlayerLanding.h" />
+    <ClInclude Include="Project\Player\PlayerDash.h" />
+    <ClInclude Include="Project\Player\PlayerSword.h" />
+    <ClInclude Include="Project\Scene\SceneConfig.h" />
+    <ClInclude Include="Project\Scene\SceneDebug.h" />
+    <ClInclude Include="Project\Scene\SceneGame.h" />
+    <ClInclude Include="Project\Scene\SceneGameover.h" />
+    <ClInclude Include="Project\Scene\SceneMenu.h" />
+    <ClInclude Include="Project\Scene\ScenePause.h" />
+    <ClInclude Include="Project\Scene\SceneResult.h" />
+    <ClInclude Include="Project\Scene\SceneTitle.h" />
+    <ClInclude Include="Project\UI\Controller\ResultUI.h" />
+    <ClInclude Include="Project\UI\Controller\TitleUI.h" />
+    <ClInclude Include="Project\UI\Dialog.h" />
+    <ClInclude Include="Project\UI\UIGenerator.h" />
+    <ClInclude Include="Project\UI\UIImage.h" />
+    <ClInclude Include="Project\UI\ToggleImage.h" />
+    <ClInclude Include="Project\UI\UIBar.h" />
+    <ClInclude Include="Project\GameManagement\StageManager.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Project\UI\UIDirectionalInput.h" />
+    <ClInclude Include="MyLibrary\PostEffect\PostEffectVignette.h" />
+    <ClInclude Include="Project\UI\UIText.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="MyLibrary\Shader\MV1Shader\MV1PixelShader.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="MyLibrary\Shader\PixcelShader_4Frame.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="MyLibrary\Shader\VertexShader_4Frame.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)Data/Shader/%(Filename).vso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">$(ProjectDir)Data/Shader/%(Filename).vso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)Data/Shader/%(Filename).vso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)Data/Shader/%(Filename).vso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">$(ProjectDir)Data/Shader/%(Filename).vso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)Data/Shader/%(Filename).vso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Project\Shader\SkyBox.hlsl">
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Project\Shader\ButtonHighlight.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)/Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">$(ProjectDir)/Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)/Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)/Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">$(ProjectDir)/Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)/Data/Shader/%(Filename).pso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Project\Shader\EnemyExist.hlsl">
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)Data/Shader/%(Filename).vso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">$(ProjectDir)Data/Shader/%(Filename).vso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Project\Shader\PauseDissolve.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Project\Shader\Vignette.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)Data/Shader/%(Filename).pso</ObjectFileOutput>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\Yuki_School\Tools\Effekseer\Sample\01_NextSoft01\Texture\Shock_wave_ring004.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="2025Winter.rc" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{a998f92a-5b72-435e-a2db-0ac6fb5c1b2d}</ProjectGuid>
+    <RootNamespace>My2025Winter</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <EnableASAN>true</EnableASAN>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <EnableASAN>false</EnableASAN>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <EnableASAN>true</EnableASAN>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <MultiProcFXC>true</MultiProcFXC>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">
+    <MultiProcFXC>true</MultiProcFXC>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <MultiProcFXC>true</MultiProcFXC>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">
+    <MultiProcFXC>true</MultiProcFXC>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <MultiProcFXC>true</MultiProcFXC>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <MultiProcFXC>true</MultiProcFXC>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);../EffekseerForDxLib</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <UndefinePreprocessorDefinitions>
+      </UndefinePreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>../EffekseerForDxLib</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)Data/Shader/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);../EffekseerForDxLib</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <UndefinePreprocessorDefinitions>
+      </UndefinePreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>../EffekseerForDxLib</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)Data/Shader/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);../EffekseerForDxLib</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <UndefinePreprocessorDefinitions>
+      </UndefinePreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>../EffekseerForDxLib</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)Data/Shader/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions);NOMINMAX</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);../EffekseerForDxLib</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <UndefinePreprocessorDefinitions>
+      </UndefinePreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>../EffekseerForDxLib</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)Data/Shader/%(Filename).cso</ObjectFileOutput>
+      <AdditionalIncludeDirectories>
+      </AdditionalIncludeDirectories>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='AddressSanitizer|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions);NOMINMAX</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);../EffekseerForDxLib</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <UndefinePreprocessorDefinitions>
+      </UndefinePreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>../EffekseerForDxLib</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)Data/Shader/%(Filename).cso</ObjectFileOutput>
+      <AdditionalIncludeDirectories>
+      </AdditionalIncludeDirectories>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions);NOMINMAX</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);../EffekseerForDxLib</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <UndefinePreprocessorDefinitions>
+      </UndefinePreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>../EffekseerForDxLib</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)Data/Shader/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

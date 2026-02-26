@@ -1,0 +1,5 @@
+Name,Kind,PosX,PosY,Scale,Right,Left,Up,Down,EventID,ImgName
+Resume,Button,270,170,1,None,None,GoTitle,Config,ResumeGame,ButtonResumeGame.png
+Config,Button,270,290,1,None,None,Resume,GoMenu,GoConfig,ButtonConfigGame.png
+GoMenu,Button,270,410,1,None,None,Config,GoTitle,GoMenu,ButtonReturnToMenu.png
+GoTitle,Button,270,530,1,None,None,GoMenu,Resume,GoTitle,ButtonReturnToTitle.png

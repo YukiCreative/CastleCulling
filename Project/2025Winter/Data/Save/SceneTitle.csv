@@ -1,0 +1,4 @@
+Name,Kind,PosX,PosY,Scale,Right,Left,Up,Down,EventID,ImgName
+Title,Image,325,540,1,None,None,None,None,None,Title.png
+Start,Button,880,600,0.5,Exit,Exit,None,None,StartGame,Start.png
+Exit,Button,1130,600,0.5,Start,Start,None,None,QuitGame,Exit.png

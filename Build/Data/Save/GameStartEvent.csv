@@ -1,0 +1,4 @@
+BehaviorKind,Prompt,Prompt2,Start,Duration,Pos1X,Pos1Y,Pos1Z,Pos2X,Pos2Y,Pos2Z
+ActorMove,Player,,0,180,0,0,0,0,0,500
+ModelAnimation,Player,Armature|Walk,0,1,0,0,0,0,0,0
+SceneChangeWithFade,SceneGame,,30,30,0,0,0,0,0,0

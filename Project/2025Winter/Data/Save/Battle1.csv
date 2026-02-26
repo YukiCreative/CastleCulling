@@ -1,0 +1,5 @@
+Kind,PosX,PosY,PosZ,RotateX,RotateY,RotateZ,ScaleX,ScaleY,ScaleZ
+FlyingZako,485.691,0,7308.895,0,0,0,1,1,1
+FlyingZako,-509.6716,0,7326.774,0,0,0,1,1,1
+BattleWall,0,400,5600,0,0,0,10,10,0.2
+BattleWall,0,400,8000,0,0,0,10,10,0.2

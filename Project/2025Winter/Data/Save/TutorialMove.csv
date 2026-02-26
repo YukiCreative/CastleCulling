@@ -1,0 +1,2 @@
+Name,Kind,PosX,PosY,Scale,Right,Left,Up,Down,EventID,ImgName
+Move,Image,640,200,1,None,None,None,None,None,MoveTutorial.png
