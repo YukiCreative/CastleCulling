@@ -42,8 +42,8 @@ namespace
 
 	const Vector2 kDrag = { 0.1f, 0.01f };
 
-	const Vector3 kLockOnOffset = {0.0f, 1000.0f, 0.0f};
-	// Žg‚í‚È‚¢‚©‚à 
+	// UIŠÖ˜A
+	const Vector3 kLockOnOffset = {0.0f, 500.0f, 0.0f};
 	const Vector3 kHPUIOffset = { 0.0f, 1000.0f, 0.0f };
 
 	constexpr float kAttackAverage = 300.0f;

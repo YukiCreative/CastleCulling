@@ -39,7 +39,7 @@ namespace
 	const Vector2 kDefaultDrag = {0.1f, 0.1f};
 	const Vector2 kFallDrag = {0.1f, 0.01f};
 
-	const Vector3 kLockOnOffset = {0.0f, 200.0f, 0.0f};
+	const Vector3 kLockOnOffset = {0.0f, 100.0f, 0.0f};
 	const Vector3 kHPUIOffset = { 0.0f, 300.0f, 0.0f };
 
 	constexpr float kAttackAverage = 300.0f;

@@ -136,8 +136,9 @@ void PlayerUI::UpdateUIParam()
 	// ロックオンしている時、その敵の上にカーソルを移動させる
 	if (m_player->IsLockOn())
 	{
-		Vector3 screenPos = ConvWorldPosToScreenPos(m_player->GetLockOnActor().lock()->GetPos());
-		m_lockOnCursor->SetPos({ screenPos.x, screenPos.y + -100.0f });
+		auto lockOnActor = m_player->GetLockOnActor().lock();
+		Vector3 screenPos = ConvWorldPosToScreenPos(lockOnActor->GetPos() + lockOnActor->GetLockOnOffset());
+		m_lockOnCursor->SetPos({ screenPos.x, screenPos.y});
 
 		m_lockOnCursor->SetIsDraw(true);
 	}
