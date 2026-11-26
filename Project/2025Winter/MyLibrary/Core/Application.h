@@ -26,6 +26,9 @@ private:
 
 private:
 
+	// ウィンドウモードかどうか
+	bool m_isWindowMode = false;
+
 	bool m_isRunning;
 	bool m_isPause;
 

@@ -107,12 +107,13 @@ bool Application::Init()
 	SetMainWindowText("CastleCulling");
 	SetWindowIconID(IDI_ICON1);
 
-	// 初期化前に必要な情報の定義
-	ChangeWindowMode(Game::kInitWindowMode);
+	// 決まった値にしている
 	SetGraphMode(Game::kScreenWidth, Game::kScreenHeight, Game::kColorBitDepth);
 
 	// DxLibの初期化で、エラったら即異常値を返す
 	if (DxLib_Init() == -1) return false;
+	// フルスクかどうかのデフォルトはヘッダに書いている
+	ChangeWindowMode(m_isWindowMode);
 
 	// 裏画面に描画します
 	SetDrawScreen(DX_SCREEN_BACK);
@@ -146,6 +147,8 @@ void Application::Run()
 	scenes.Init();
 	Input& input = Input::GetInstance();
 	input.Init();
+	// フルスクリーン切り替えのためのキーイベントを登録
+	input.AddEvent("ToggleFullScreen", InputDevice(input.m_checkFunctinMap["Keyboard"], KEY_INPUT_B));
 	EffectManager& effect = EffectManager::GetInstance();
 	effect.Init();
 	SoundManager& sound = SoundManager::GetInstance();
@@ -164,6 +167,13 @@ void Application::Run()
 		long long beforFrameTime = GetNowHiPerformanceCount();
 
 		input.Update();
+
+		// もしFキーが押されていたらフルスクリーン切り替え
+		if (input.IsTrigger("ToggleFullScreen"))
+		{
+			m_isWindowMode = !m_isWindowMode;
+			ChangeWindowMode(m_isWindowMode);
+		}
 
 #if USE_DEBUG_PAUSE
 		// デバッグの一時停止処理

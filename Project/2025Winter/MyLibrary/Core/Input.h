@@ -117,6 +117,16 @@ public:
 	// 複数のファイルを読み込むと、その分だけイベントが追加されます
 	void LoadInputEvents(const std::string& loadPath);
 
+public:
+
+	// 外部からイベントを追加するためにこれらを参照したい
+
+	// それぞれのデバイスに対応したチェック方法を登録する
+	std::unordered_map<std::string, std::function<bool(const int)>> m_checkFunctinMap;
+	// DxLibの入力コードと僕がCSVに書く文字列との対応表
+	// map最強！
+	std::unordered_map<std::string, int> m_inputCodeMap;
+
 private:
 	// いつものごとくシングルトン
 	Input();
@@ -125,12 +135,6 @@ private:
 
 	std::shared_ptr<DxLib::tagDINPUT_JOYSTATE> m_padInput;
 	std::shared_ptr<DxLib::tagDINPUT_JOYSTATE> m_beforePadInput;
-
-	// それぞれのデバイスに対応したチェック方法を登録する
-	std::unordered_map<std::string, std::function<bool(const int)>> m_checkFunctinMap;
-	// DxLibの入力コードと僕がCSVに書く文字列との対応表
-	// map最強！
-	std::unordered_map<std::string, int> m_inputCodeMap;
 
 	std::array<char, 256> m_keyInput;
 	std::array<char, 256> m_beforeKeyInput;
